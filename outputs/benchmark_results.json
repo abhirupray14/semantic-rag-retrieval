@@ -1,0 +1,98 @@
+[
+    {
+        "original_query": "How does the platform manage sudden increases in user traffic?",
+        "expanded_query": "how does the platform manage sudden increases in user traffic? high traffic scalability autoscaling load balancing concurrent requests rate limiting distributed infrastructure",
+        "strategy_a_results": [
+            {
+                "document": "on predefined thresholds to prevent resource exhaustion. This mechanism improves platform stability during sudden traffic spikes. Horizontal scaling increases the number of service instances to improve throughput and handle concurrent workloads. Distributed systems dynamically provision additional resources when demand increases. Horizontal scalability is critical for cloud-native applications with unpredictable traffic patterns. Database sharding distributes large datasets across multiple database servers to improve scalability and query performance. Each shard stores a subset of the overall data, reducing the load on individual",
+                "score": 0.5283635258674622
+            },
+            {
+                "document": "Modern distributed systems are designed to handle large-scale user traffic while maintaining high availability and low latency. Load balancers distribute incoming requests across multiple application servers to prevent any single node from becoming overloaded. This improves system stability and ensures efficient utilization of computing resources. Kubernetes orchestration platforms automatically scale application pods during periods of increased demand. Autoscaling policies monitor CPU utilization, memory consumption, and request throughput to dynamically allocate additional resources. This helps maintain application responsiveness during peak traffic",
+                "score": 0.46199673414230347
+            },
+            {
+                "document": "are regularly tested to ensure operational reliability. Monitoring and observability tools continuously track system health metrics such as latency, CPU utilization, memory usage, and error rates. Platforms like Prometheus and Grafana provide real-time insights into infrastructure performance. Engineering teams use monitoring dashboards to proactively identify operational issues. Rate limiting protects APIs and backend systems from excessive traffic and malicious abuse. Incoming requests are restricted based on predefined thresholds to prevent resource exhaustion. This mechanism improves platform stability during sudden traffic",
+                "score": 0.4579510986804962
+            }
+        ],
+        "strategy_b_results": [
+            {
+                "document": "on predefined thresholds to prevent resource exhaustion. This mechanism improves platform stability during sudden traffic spikes. Horizontal scaling increases the number of service instances to improve throughput and handle concurrent workloads. Distributed systems dynamically provision additional resources when demand increases. Horizontal scalability is critical for cloud-native applications with unpredictable traffic patterns. Database sharding distributes large datasets across multiple database servers to improve scalability and query performance. Each shard stores a subset of the overall data, reducing the load on individual",
+                "score": 0.6869387626647949
+            },
+            {
+                "document": "Modern distributed systems are designed to handle large-scale user traffic while maintaining high availability and low latency. Load balancers distribute incoming requests across multiple application servers to prevent any single node from becoming overloaded. This improves system stability and ensures efficient utilization of computing resources. Kubernetes orchestration platforms automatically scale application pods during periods of increased demand. Autoscaling policies monitor CPU utilization, memory consumption, and request throughput to dynamically allocate additional resources. This helps maintain application responsiveness during peak traffic",
+                "score": 0.6735365390777588
+            },
+            {
+                "document": "are regularly tested to ensure operational reliability. Monitoring and observability tools continuously track system health metrics such as latency, CPU utilization, memory usage, and error rates. Platforms like Prometheus and Grafana provide real-time insights into infrastructure performance. Engineering teams use monitoring dashboards to proactively identify operational issues. Rate limiting protects APIs and backend systems from excessive traffic and malicious abuse. Incoming requests are restricted based on predefined thresholds to prevent resource exhaustion. This mechanism improves platform stability during sudden traffic",
+                "score": 0.5284382700920105
+            }
+        ]
+    },
+    {
+        "original_query": "How does the architecture recover from infrastructure failures?",
+        "expanded_query": "how does the architecture recover from infrastructure failures? fault tolerance redundancy replication disaster recovery failover system resilience high availability",
+        "strategy_a_results": [
+            {
+                "document": "improve the resilience of modern distributed systems. These architectural principles help organizations maintain reliable digital services under varying workloads and infrastructure conditions.",
+                "score": 0.5227514505386353
+            },
+            {
+                "document": "is achieved through replication and redundancy strategies. Critical services are deployed across multiple nodes and regions to minimize downtime during infrastructure failures. Replicated systems ensure that backup instances can continue processing requests when primary services become unavailable. Disaster recovery mechanisms help organizations restore services after major outages or infrastructure failures. Backup replication and automated failover systems reduce recovery time and improve business continuity. Recovery procedures are regularly tested to ensure operational reliability. Monitoring and observability tools continuously track system health",
+                "score": 0.5227447748184204
+            },
+            {
+                "document": "Large language models can rewrite ambiguous queries into more descriptive search representations. Expanded queries often improve semantic matching performance in vector retrieval systems. Cloud-native infrastructure platforms are designed to support scalability, resilience, and automated deployment workflows. Infrastructure-as-code tools allow engineering teams to provision environments consistently across multiple regions. Automation reduces operational overhead and improves deployment reliability. Continuous monitoring, autoscaling, replication, and intelligent traffic routing collectively improve the resilience of modern distributed systems. These architectural principles help organizations maintain reliable digital",
+                "score": 0.4029233455657959
+            }
+        ],
+        "strategy_b_results": [
+            {
+                "document": "is achieved through replication and redundancy strategies. Critical services are deployed across multiple nodes and regions to minimize downtime during infrastructure failures. Replicated systems ensure that backup instances can continue processing requests when primary services become unavailable. Disaster recovery mechanisms help organizations restore services after major outages or infrastructure failures. Backup replication and automated failover systems reduce recovery time and improve business continuity. Recovery procedures are regularly tested to ensure operational reliability. Monitoring and observability tools continuously track system health",
+                "score": 0.7846740484237671
+            },
+            {
+                "document": "improve the resilience of modern distributed systems. These architectural principles help organizations maintain reliable digital services under varying workloads and infrastructure conditions.",
+                "score": 0.660807728767395
+            },
+            {
+                "document": "of services within distributed applications. Each service can be updated or restarted without affecting the entire platform. This architecture improves maintainability and allows engineering teams to scale specific workloads independently. Message queues are commonly used to process asynchronous workloads in distributed environments. Systems such as Kafka and RabbitMQ decouple services and improve fault isolation. Queue-based communication helps prevent request bottlenecks during traffic spikes. Fault tolerance is achieved through replication and redundancy strategies. Critical services are deployed across multiple nodes and",
+                "score": 0.5503854155540466
+            }
+        ]
+    },
+    {
+        "original_query": "How is application response time optimized in distributed systems?",
+        "expanded_query": "how is application response time optimized in distributed systems? latency reduction caching CDN performance optimization monitoring throughput high-volume requests",
+        "strategy_a_results": [
+            {
+                "document": "request throughput to dynamically allocate additional resources. This helps maintain application responsiveness during peak traffic conditions. Caching layers significantly reduce the number of repetitive database queries in high-volume systems. Frequently accessed data is temporarily stored in in-memory caching systems such as Redis or Memcached. By reducing direct database access, caching improves response time and lowers backend infrastructure load. Microservices architecture enables independent deployment and scaling of services within distributed applications. Each service can be updated or restarted without affecting the",
+                "score": 0.49937212467193604
+            },
+            {
+                "document": "of services within distributed applications. Each service can be updated or restarted without affecting the entire platform. This architecture improves maintainability and allows engineering teams to scale specific workloads independently. Message queues are commonly used to process asynchronous workloads in distributed environments. Systems such as Kafka and RabbitMQ decouple services and improve fault isolation. Queue-based communication helps prevent request bottlenecks during traffic spikes. Fault tolerance is achieved through replication and redundancy strategies. Critical services are deployed across multiple nodes and",
+                "score": 0.4778907597064972
+            },
+            {
+                "document": "performance. Each shard stores a subset of the overall data, reducing the load on individual database nodes. Sharding helps large-scale applications manage growing volumes of user information efficiently. Content Delivery Networks (CDNs) reduce latency by caching static assets closer to end users. Images, videos, and frontend resources are served from geographically distributed edge locations. CDNs improve application responsiveness and reduce load on origin servers. Authentication and authorization systems secure distributed applications by validating user identities and controlling resource access. Technologies",
+                "score": 0.45498982071876526
+            }
+        ],
+        "strategy_b_results": [
+            {
+                "document": "request throughput to dynamically allocate additional resources. This helps maintain application responsiveness during peak traffic conditions. Caching layers significantly reduce the number of repetitive database queries in high-volume systems. Frequently accessed data is temporarily stored in in-memory caching systems such as Redis or Memcached. By reducing direct database access, caching improves response time and lowers backend infrastructure load. Microservices architecture enables independent deployment and scaling of services within distributed applications. Each service can be updated or restarted without affecting the",
+                "score": 0.5706755518913269
+            },
+            {
+                "document": "performance. Each shard stores a subset of the overall data, reducing the load on individual database nodes. Sharding helps large-scale applications manage growing volumes of user information efficiently. Content Delivery Networks (CDNs) reduce latency by caching static assets closer to end users. Images, videos, and frontend resources are served from geographically distributed edge locations. CDNs improve application responsiveness and reduce load on origin servers. Authentication and authorization systems secure distributed applications by validating user identities and controlling resource access. Technologies",
+                "score": 0.5628121495246887
+            },
+            {
+                "document": "of services within distributed applications. Each service can be updated or restarted without affecting the entire platform. This architecture improves maintainability and allows engineering teams to scale specific workloads independently. Message queues are commonly used to process asynchronous workloads in distributed environments. Systems such as Kafka and RabbitMQ decouple services and improve fault isolation. Queue-based communication helps prevent request bottlenecks during traffic spikes. Fault tolerance is achieved through replication and redundancy strategies. Critical services are deployed across multiple nodes and",
+                "score": 0.47496330738067627
+            }
+        ]
+    }
+]
